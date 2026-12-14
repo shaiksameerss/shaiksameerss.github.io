@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Shaik Sameer — AI Engineer, Python Developer, Generative AI and Agentic AI.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Shaik Sameer | AI Engineer & Python Developer</title>
+  <style>
+    :root {
+      --bg: #0b1020; --panel: #121a2e; --panel2: #17223a; --text: #edf2ff;
+      --muted: #a8b4cc; --accent: #70e1d1; --accent2: #8ea7ff; --line: #26334e;
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: radial-gradient(circle at 80% 0%, #1b2b4a 0, transparent 32%), var(--bg);
+      color: var(--text); font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(var(--max), calc(100% - 40px)); margin: auto; }
+    header { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(16px); background: #0b1020dd; border-bottom: 1px solid var(--line); }
+    nav { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-weight: 800; letter-spacing: .03em; }
+    .brand span { color: var(--accent); }
+    .navlinks { display: flex; flex-wrap: wrap; gap: 22px; color: var(--muted); font-size: .92rem; }
+    .navlinks a:hover { color: var(--accent); }
+    .hero { padding: 105px 0 85px; display: grid; grid-template-columns: 1.5fr .8fr; gap: 50px; align-items: center; }
+    .eyebrow { color: var(--accent); font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: .78rem; }
+    h1 { font-size: clamp(2.7rem, 6vw, 5rem); line-height: 1.04; letter-spacing: -.055em; margin: 16px 0; }
+    h1 span { color: var(--accent); }
+    .lead { color: var(--muted); font-size: 1.12rem; max-width: 690px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .btn { padding: 11px 18px; border-radius: 10px; border: 1px solid var(--line); font-weight: 700; display: inline-flex; gap: 9px; align-items: center; }
+    .btn.primary { background: var(--accent); color: #07131b; border-color: var(--accent); }
+    .btn:hover { transform: translateY(-2px); }
+    .hero-card { background: linear-gradient(145deg, #182642, #10182a); border: 1px solid #31415f; padding: 28px; border-radius: 22px; box-shadow: 0 24px 70px #0005; }
+    .monogram { width: 76px; height: 76px; display: grid; place-items: center; border-radius: 20px; background: linear-gradient(135deg, var(--accent), var(--accent2)); color: #07131b; font-size: 1.65rem; font-weight: 900; }
+    .hero-card h3 { margin: 20px 0 5px; font-size: 1.25rem; }
+    .hero-card p { margin: 0; color: var(--muted); }
+    .quick { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 22px; }
+    .quick div { background: #ffffff08; border: 1px solid var(--line); border-radius: 12px; padding: 12px; }
+    .quick strong { display: block; color: var(--accent); font-size: 1.05rem; }
+    .quick small { color: var(--muted); }
+    section { padding: 62px 0; scroll-margin-top: 78px; }
+    .section-head { margin-bottom: 28px; }
+    .section-head h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -.035em; margin: 4px 0; }
+    .section-head p { color: var(--muted); margin: 0; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 17px; padding: 23px; }
+    .card h3 { margin: 0 0 6px; font-size: 1.15rem; }
+    .card p { color: var(--muted); margin: 8px 0 0; }
+    .meta { color: var(--accent); font-size: .86rem; font-weight: 700; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .tag { color: #cbd6ec; background: #202d48; border: 1px solid #30415f; border-radius: 99px; padding: 5px 10px; font-size: .82rem; }
+    .timeline { display: grid; gap: 18px; }
+    .role { border-left: 2px solid var(--accent); padding: 2px 0 3px 22px; }
+    .role ul { color: var(--muted); padding-left: 20px; margin-bottom: 0; }
+    .role li { margin: 7px 0; }
+    .skill-group { margin-bottom: 18px; }
+    .skill-group h3 { font-size: 1rem; margin: 0 0 10px; }
+    .project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .project { display: flex; flex-direction: column; }
+    .project .tags { margin-top: auto; padding-top: 16px; }
+    .patent { border-color: #466a70; background: linear-gradient(140deg, #142c35, #121a2e); }
+    .edu { display: grid; grid-template-columns: 1fr auto; gap: 10px; }
+    footer { border-top: 1px solid var(--line); padding: 30px 0 45px; color: var(--muted); }
+    .footer-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+    .muted { color: var(--muted); }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; padding: 75px 0 55px; gap: 30px; }
+      .grid, .project-grid { grid-template-columns: 1fr; }
+      .navlinks { gap: 12px; font-size: .82rem; }
+      .wrap { width: min(100% - 28px, var(--max)); }
+    }
+    @media (max-width: 480px) {
+      nav { align-items: flex-start; padding: 15px 0; flex-direction: column; }
+      .navlinks { width: 100%; }
+      .quick { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#home">SHAIK <span>SAMEER</span></a>
+    <div class="navlinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+      <a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">AI Engineer · Python Developer · Generative AI</div>
+      <h1>Building useful AI solutions with <span>Python & LLMs.</span></h1>
+      <p class="lead">I'm Shaik Sameer, an AI Engineer and Python Developer focused on Generative AI, RAG architectures, agentic workflows, backend APIs, and intelligent automation.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore my projects ↗</a>
+        <a class="btn" href="mailto:sameermech1122@gmail.com">Contact me</a>
+        <a class="btn" href="https://linkedin.com/in/shaik-sameer-027855167" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <div class="monogram">SS</div>
+      <h3>Shaik Sameer</h3>
+      <p>Hyderabad, India</p>
+      <div class="quick">
+        <div><strong>AI / LLM</strong><small>Application development</small></div>
+        <div><strong>Python</strong><small>Backend & automation</small></div>
+        <div><strong>RAG</strong><small>Knowledge assistants</small></div>
+        <div><strong>Agentic AI</strong><small>Workflow orchestration</small></div>
+      </div>
+    </aside>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Introduction</div><h2>About me</h2></div>
+      <div class="card">
+        <p>AI Engineer and Python Developer with experience developing Python-based automation, Generative AI applications, LLM integrations, and intelligent workflow solutions. Skilled in Python, FastAPI, Django, REST APIs, OpenAI API, prompt engineering, RAG, LangChain, LangGraph, AI agents, SQL, PostgreSQL, Pandas, NumPy, Git, Docker, and Microsoft Azure.</p>
+        <p>Hands-on experience building AI-powered applications, conversational AI solutions, data-driven chatbots, API integrations, and automation workflows. Interested in building scalable enterprise AI solutions using Python, LLMs, RAG architectures, AI agents, and intelligent automation.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Capabilities</div><h2>Technical skills</h2></div>
+      <div class="grid">
+        <div class="card skill-group"><h3>Programming & backend</h3><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">FastAPI</span><span class="tag">Django</span><span class="tag">REST APIs</span><span class="tag">Pydantic</span><span class="tag">OOP</span><span class="tag">Async Programming</span></div></div>
+        <div class="card skill-group"><h3>Generative AI & agentic AI</h3><div class="tags"><span class="tag">OpenAI API</span><span class="tag">LLMs</span><span class="tag">Prompt Engineering</span><span class="tag">RAG</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">AI Agents</span><span class="tag">Embeddings</span><span class="tag">Vector Databases</span><span class="tag">Tool Calling</span></div></div>
+        <div class="card skill-group"><h3>Data technologies</h3><div class="tags"><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">PostgreSQL</span><span class="tag">Excel</span><span class="tag">Data Cleaning</span><span class="tag">Data Analysis</span><span class="tag">Data Visualization</span></div></div>
+        <div class="card skill-group"><h3>Cloud, DevOps & testing</h3><div class="tags"><span class="tag">Microsoft Azure</span><span class="tag">Azure Data Factory</span><span class="tag">Docker</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">CI/CD</span><span class="tag">Linux</span><span class="tag">PyTest</span><span class="tag">API Testing</span><span class="tag">Debugging</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Career</div><h2>Professional experience</h2></div>
+      <div class="timeline">
+        <article class="role">
+          <div class="meta">CGS India Private Limited · Hyderabad, India</div>
+          <h3>Technical Support Engineer – AI Solutions / Agentic AI</h3>
+          <ul>
+            <li>Developed Python-based AI solutions and intelligent automation workflows using Generative AI, LLMs, and OpenAI technologies.</li>
+            <li>Designed agentic AI workflows for multi-step task execution, including task decomposition, decision-making, workflow routing, and controlled execution.</li>
+            <li>Integrated OpenAI APIs with Python applications to build context-aware and task-specific AI capabilities.</li>
+            <li>Developed modular LLM application workflows using LangChain and agent-based architecture for intelligent task automation.</li>
+            <li>Designed AI workflows incorporating tool calling and API integrations to enable controlled interaction with external services.</li>
+            <li>Developed REST API integrations using Python and FastAPI; worked with structured data, SQL, testing, debugging, and validation.</li>
+          </ul>
+        </article>
+        <article class="role">
+          <div class="meta">Wipro Technologies · Hyderabad, India</div>
+          <h3>Project Engineer – AI / Python Applications</h3>
+          <ul>
+            <li>Developed Python-based automation solutions to streamline repetitive business processes and improve operational efficiency.</li>
+            <li>Integrated OpenAI API with Python applications to develop conversational AI and data-driven chatbot capabilities.</li>
+            <li>Built an OpenAI-powered chatbot capable of processing Excel data and generating natural-language responses based on business data.</li>
+            <li>Developed Python scripts for data processing, automation, validation, transformation, and application workflows.</li>
+            <li>Worked with SQL and structured datasets for data retrieval, processing, analysis, and automation use cases.</li>
+            <li>Worked with API integration and backend application workflows using Python and REST-based services.</li>
+            <li>Implemented exception handling, debugging, validation, and troubleshooting to improve application reliability.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Selected work</div><h2>Projects</h2><p>AI applications, automation, and engineering projects from my resume.</p></div>
+      <div class="project-grid">
+        <article class="card project">
+          <div class="meta">Python · FastAPI · OpenAI API · RAG · LangChain</div>
+          <h3>AI-Powered Enterprise Knowledge Assistant</h3>
+          <p>Developed an enterprise knowledge assistant with document ingestion, text chunking, embeddings, semantic search, context retrieval, and LLM-generated answers grounded in retrieved information. Built FastAPI endpoints for document processing, querying, and response generation.</p>
+          <div class="tags"><span class="tag">RAG</span><span class="tag">Semantic Search</span><span class="tag">FastAPI</span></div>
+        </article>
+        <article class="card project">
+          <div class="meta">Python · OpenAI API · LangChain · LangGraph</div>
+          <h3>Agentic AI Automation Assistant</h3>
+          <p>Designed an agentic AI application for multi-step business and technical workflows, implementing agent orchestration, task decomposition, workflow routing, tool calling, and controlled task execution.</p>
+          <div class="tags"><span class="tag">AI Agents</span><span class="tag">LangGraph</span><span class="tag">Tool Calling</span></div>
+        </article>
+        <article class="card project">
+          <div class="meta">Python · OpenAI API · Pandas · NumPy · Excel</div>
+          <h3>OpenAI Data Analysis Chatbot</h3>
+          <p>Built a conversational chatbot to answer natural-language questions and analyze Excel-based business data, using Python data processing and transformation with Pandas and NumPy.</p>
+          <div class="tags"><span class="tag">Chatbot</span><span class="tag">Data Analysis</span><span class="tag">Excel</span></div>
+        </article>
+        <article class="card project patent">
+          <div class="meta">Patent application · Arduino · Embedded systems</div>
+          <h3>Autonomous Biryani Cooking Machine</h3>
+          <p>Developed an automated cooking machine using Arduino, servo motors, pumps, sensors, and programmed control logic.</p>
+          <p><strong>Patent Application No. 202241054169</strong> · Published September 2022 (as stated in resume).</p>
+          <div class="tags"><span class="tag">Arduino</span><span class="tag">Automation</span><span class="tag">Patent</span></div>
+        </article>
+        <article class="card project">
+          <div class="meta">Python · CATIA</div>
+          <h3>Python-CATIA Automation</h3>
+          <p>Developed Python scripts to automate repetitive CAD modelling activities in CATIA, reducing manual effort and improving modelling consistency.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">CAD Automation</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Academic background</div><h2>Education & certifications</h2></div>
+      <div class="grid">
+        <div class="card">
+          <div class="edu"><div><h3>B.Tech in Mechanical Engineering</h3><p>Chalapathi Institute of Engineering and Technology, Guntur</p></div><div class="meta">2019–2022</div></div>
+          <p class="muted">Percentage: 70%</p>
+          <hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
+          <div class="edu"><div><h3>Diploma in Mechanical Engineering</h3><p>Chalapathi Institute of Technology, Guntur</p></div><div class="meta">2016–2019</div></div>
+          <p class="muted">Percentage: 75%</p>
+        </div>
+        <div class="card">
+          <h3>Certifications</h3>
+          <p>AI Data Scientist Course — Centurion University of Technology and Management.</p>
+          <p>CCNA — Cisco Certified Network Associate, Zoom Technologies.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Let's connect</div><h2>Contact</h2><p>Open to opportunities in AI engineering, Generative AI, Agentic AI, Python development, and AI application development.</p></div>
+      <div class="card">
+        <p><strong>Email:</strong> <a href="mailto:sameermech1122@gmail.com">sameermech1122@gmail.com</a></p>
+        <p><strong>Phone:</strong> <a href="tel:+919603218622">+91 9603218622</a></p>
+        <p><strong>Location:</strong> Hyderabad, India</p>
+        <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/shaik-sameer-027855167" target="_blank" rel="noopener">linkedin.com/in/shaik-sameer-027855167 ↗</a></p>
+        <p><strong>GitHub:</strong> <span class="muted">Add your GitHub profile URL here before publishing.</span></p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer-row"><span>© <span id="year"></span> Shaik Sameer</span><span>Built with HTML & CSS · Hosted on GitHub Pages</span></div></footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
